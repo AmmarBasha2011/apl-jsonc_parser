@@ -1,0 +1,20 @@
+{
+  "name": "jsonc_parser",
+  "package": "jsonc-parser",
+  "version": "1.0.0",
+  "title": "مكتبة jsonc_parser — مكتبة jsonc_parser للغة APL للغة APL",
+  "description": "مكتبة jsonc_parser للغة APL. كلمات عربية للغة APL تلف حزمة jsonc_parser.",
+  "entry": "jsonc_parser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonc-parser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonc_parser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonc_parser"
+}
